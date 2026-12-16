@@ -127,8 +127,13 @@ select {
 
 .paleta {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
+}
+
+/* 6 y 9 colores entran justo en 3 columnas; 8, en 4 */
+.paleta[data-cantidad="8"] {
+  grid-template-columns: repeat(4, 1fr);
 }
 
 .tarjeta {
@@ -246,7 +251,8 @@ select {
     width: 100%;
   }
 
-  .paleta {
+  .paleta,
+  .paleta[data-cantidad="8"] {
     grid-template-columns: repeat(2, 1fr);
   }
 
