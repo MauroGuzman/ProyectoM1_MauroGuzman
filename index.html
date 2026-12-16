@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generador de paletas de colores aleatorias para Colorfly Studio.">
+  <title>Generador de paletas | Colorfly Studio</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/colores.js" defer></script>
+  <script src="js/almacenamiento.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <p class="marca">Colorfly Studio</p>
+    <h1>Generador de paletas</h1>
+    <p>Elegí un tamaño, generá colores al azar y bloqueá los que te gusten para conservarlos.</p>
+  </header>
+
+  <main>
+    <form class="controles" id="formulario">
+      <div class="campo">
+        <label for="tamano">Tamaño de la paleta</label>
+        <select id="tamano" name="tamano">
+          <option value="6" selected>6 colores</option>
+          <option value="8">8 colores</option>
+          <option value="9">9 colores</option>
+        </select>
+      </div>
+      <button class="boton boton-principal" type="submit">Generar paleta</button>
+      <button class="boton" id="guardar" type="button">Guardar paleta</button>
+    </form>
+
+    <section aria-labelledby="titulo-paleta">
+      <h2 id="titulo-paleta">Tu paleta</h2>
+      <p class="ayuda">Hacé clic en un color para copiar su código HEX.</p>
+      <ul class="paleta" id="paleta"></ul>
+    </section>
+
+    <section aria-labelledby="titulo-guardadas">
+      <h2 id="titulo-guardadas" tabindex="-1">Paletas guardadas</h2>
+      <p class="ayuda" id="sin-guardadas">Todavía no guardaste ninguna paleta.</p>
+      <ul class="guardadas" id="guardadas"></ul>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Proyecto Integrador M1, Full Stack, Henry. Hecho por Mauro Guzman.</p>
+  </footer>
+
+  <!-- role="status" hace que los lectores de pantalla anuncien cada mensaje -->
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Consigna del curso: material de Henry, no se publica
+*.pdf
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
