@@ -2,7 +2,7 @@
 
 Aplicación web que genera paletas de colores aleatorias de 6, 8 o 9 colores. Es el Proyecto Integrador del Módulo 1 de la carrera Full Stack de Henry.
 
-- **Demo:** https://mauroutn.github.io/ProyectoM1_MauroGuzman/
+- **Demo:** https://mauroutn.github.io/TFI1HENRY/
 - **Uso de IA:** [docs/uso-de-ia.md](docs/uso-de-ia.md)
 
 ![Paleta con dos colores bloqueados](docs/capturas/03-colores-bloqueados.png)
@@ -22,7 +22,7 @@ Cada acción se confirma con un mensaje breve en la parte inferior de la pantall
 No hay nada que instalar. Descargá el repositorio y abrí `index.html` en el navegador:
 
 ```bash
-git clone https://github.com/MauroUTN/ProyectoM1_MauroGuzman.git
+git clone https://github.com/MauroUTN/TFI1HENRY.git
 ```
 
 También se puede usar la extensión Live Server de VS Code, que recarga la página con cada cambio.
