@@ -80,6 +80,7 @@ function crearTarjeta(color) {
 }
 
 function mostrarPaleta() {
+  listaPaleta.dataset.cantidad = paleta.length; // el CSS elige las columnas con este dato
   listaPaleta.replaceChildren(...paleta.map(crearTarjeta));
 }
 
